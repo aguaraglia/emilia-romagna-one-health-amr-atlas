@@ -10,14 +10,14 @@ Avvertenza popup (tutti gli strati letteratura): *Il segnaposto indica dove è s
 
 | Strato | File | Feature | Studi (unici) |
 |---|---|---:|---:|
-| AMR umana | `public/data/human_amr_evidence.geojson` | 11 | 16 |
+| AMR umana | `public/data/human_amr_evidence.geojson` | 11 | 17 |
 | AMR veterinaria | `public/data/veterinary_amr_evidence.geojson` | 3 | 3 |
 | AMR alimentare | `public/data/food_chain_amr_evidence.geojson` | 2 | 2 |
 | AMR ambientale | `public/data/environmental_amr_evidence.geojson` | 0 | 0 |
 | AMR nella fauna selvatica | `public/data/wildlife_amr_evidence.geojson` | 1 | 2 |
 | Studi a scala regionale (contorno non riempito) | `public/data/regional_study_outline.geojson` | 1 | 21 |
 
-Catalogo: 44 studi mappati (`public/data/literature-catalog.json`). Partenza di scoping: 45 inclusi.
+Catalogo: 45 studi mappati (`public/data/literature-catalog.json`). Partenza di scoping: 45 inclusi. Aggiornamento 2026-12-20: Toschi et al. 2026 (PMID 43195226) è un focolaio ospedaliero, non un dato di sorveglianza né un tasso regionale.
 
 Strato ambientale vuoto di proposito: i tre lavori su api mellifere (Cilia 2023, Resci 2024 colistina, Resci 2024 modelli) e gli altri ambientali sono dichiarati a scala regionale (33 apiari/colonie non nominati, in tutte le province). Restano sul contorno regionale. Nessun alveare è localizzato.
 
@@ -25,7 +25,7 @@ Campi feature (identici alla Lombardia): `place`, `geography_level` (struttura /
 
 ### Punti di struttura (OSM Nominatim, 2026-11-12, 1 req/s, User-Agent identificabile)
 
-- IRCCS AOU di Bologna, Policlinico Sant'Orsola-Malpighi (11.36096, 44.49153) — cinque studi umani (Cetatean, Djusse, Calza, Foschi; Fiorini elevato dal comune dopo il full text: «S. Orsola Hospital»).
+- IRCCS AOU di Bologna, Policlinico Sant'Orsola-Malpighi (11.36096, 44.49153) — sei studi umani (Cetatean, Djusse, Calza, Foschi; Fiorini elevato dal comune dopo il full text: «S. Orsola Hospital»; Toschi 2026, focolaio ospedaliero all'Istituto di Ematologia Seràgnoli, non sorveglianza né tasso regionale).
 - Policlinico di Modena, Via del Pozzo 71 (10.94215, 44.63535) — Gentile 2020 (MUHP, 677 posti letto, nominato esplicitamente).
 - Hesperia Hospital, Via Arquà 80, Modena (10.92393, 44.62608) — Pedretti 2024.
 - Ospedale Maggiore / AOU di Parma, Viale Gramsci (10.30830, 44.80162) — Nouvenne 2014.
