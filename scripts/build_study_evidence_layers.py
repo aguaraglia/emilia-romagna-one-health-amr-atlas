@@ -118,6 +118,7 @@ ORGANISM = {
     "pubmed_24030722": "campagna di prescrizione antibiotica territoriale",
     "pubmed_21888564": "Staphylococcus aureus",
     "pubmed_21595784": "consumo territoriale di antibiotici nella popolazione adulta",
+    "pubmed_43195226": "Escherichia coli OXA-48-like (focolaio ospedaliero in ematologia)",
 }
 
 
@@ -236,14 +237,16 @@ def main() -> None:
             "pubmed_41805090",
             "pubmed_31639545",
             "pubmed_32370005",
+            "pubmed_43195226",
         ],
         point("sant_orsola"),
         place_label("sant_orsola"),
         "struttura",
         place_basis(
             "sant_orsola",
-            "Struttura nominata nel full text o nell'abstract: IRCCS Azienda Ospedaliero-Universitaria di Bologna / Policlinico Sant'Orsola-Malpighi (Via Massarenti 9). Fiorini 2020, il cui abstract diceva solo «single center (Bologna)», è stato confermato nel full text come S. Orsola Hospital.",
+            "Struttura nominata nel full text o nell'abstract: IRCCS Azienda Ospedaliero-Universitaria di Bologna / Policlinico Sant'Orsola-Malpighi (Via Massarenti 9). Fiorini 2020, il cui abstract diceva solo «single center (Bologna)», è stato confermato nel full text come S. Orsola Hospital. Toschi 2026: Istituto di Ematologia Seràgnoli presso IRCCS AOU di Bologna; focolaio ospedaliero di Escherichia coli OXA-48-like, non un dato di sorveglianza né un tasso regionale.",
         ),
+        "Per Toschi 2026: si tratta di un focolaio ospedaliero in un reparto di ematologia, non di un dato di sorveglianza né di un tasso regionale.",
     )
     add(
         "human",

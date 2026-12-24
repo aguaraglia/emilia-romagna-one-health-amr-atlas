@@ -1,8 +1,20 @@
 {
   "schema_version": "1.0",
   "edition": "erm_amr_atlas",
-  "selection_note": "Selezione curata e aggiornata il 2026-11-12: studi regionali o locali con collegamento territoriale esplicito all'Emilia-Romagna, confermato sul full text ad accesso aperto ove disponibile (PMC, IRIS, Unpaywall). Non equivale a una revisione sistematica e gli studi locali non sono trasformati automaticamente in stime regionali. Un lavoro (PMID 35740183, Bonardi et al. 2022) è stato escluso dopo il full text perché i suini campionati al macello in provincia di Parma provenivano da 95 aziende di cinque regioni, 72 delle quali in Lombardia: in dubbio, esclusione.",
+  "selection_note": "Selezione curata e aggiornata il 2026-11-12: studi regionali o locali con collegamento territoriale esplicito all'Emilia-Romagna, confermato sul full text ad accesso aperto ove disponibile (PMC, IRIS, Unpaywall). Non equivale a una revisione sistematica e gli studi locali non sono trasformati automaticamente in stime regionali. Un lavoro (PMID 35740183, Bonardi et al. 2022) è stato escluso dopo il full text perché i suini campionati al macello in provincia di Parma provenivano da 95 aziende di cinque regioni, 72 delle quali in Lombardia: in dubbio, esclusione. Aggiornamento 2026-12-20: aggiunto Toschi et al. 2026 (PMID 43195226, PMC13870394), focolaio ospedaliero di Escherichia coli OXA-48-like in ematologia all'IRCCS AOU di Bologna; non è un dato di sorveglianza né un tasso regionale.",
   "records": [
+    {
+      "id": "pubmed_43195226",
+      "year": 2026,
+      "title": "Management and containment of an OXA-48 like-producing Escherichia coli outbreak in a hematology unit through implementation of microbiological surveillance and reinforced infection control measures",
+      "authors": "Toschi A et al.",
+      "journal": "Antimicrobial stewardship & healthcare epidemiology : ASHE",
+      "scope": "healthcare_amr",
+      "geographic_link": "IRCCS AOU di Bologna, Istituto di Ematologia Seràgnoli / Policlinico Sant'Orsola-Malpighi (focolaio ospedaliero di Escherichia coli OXA-48-like, febbraio-settembre 2024; non è un dato di sorveglianza né un tasso regionale)",
+      "pmid": "43195226",
+      "doi": "10.1017/ash.2026.10806",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/43195226/"
+    },
     {
       "id": "pubmed_41750467",
       "year": 2026,

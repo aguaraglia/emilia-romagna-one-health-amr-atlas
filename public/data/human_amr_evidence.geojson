@@ -13,16 +13,16 @@
       "properties": {
         "place": "IRCCS Azienda Ospedaliero-Universitaria di Bologna, Policlinico Sant'Orsola-Malpighi",
         "geography_level": "struttura",
-        "geography_basis": "Struttura nominata nel full text o nell'abstract: IRCCS Azienda Ospedaliero-Universitaria di Bologna / Policlinico Sant'Orsola-Malpighi (Via Massarenti 9). Fiorini 2020, il cui abstract diceva solo «single center (Bologna)», è stato confermato nel full text come S. Orsola Hospital. OpenStreetMap Nominatim: Policlinico Sant'Orsola-Malpighi, Bologna.",
-        "study_count": 5,
-        "study_ids": "pubmed_41837856; pubmed_42257329; pubmed_41805090; pubmed_31639545; pubmed_32370005",
-        "authors": "Cetatean R et al. | Djusse ME et al. | Calza L et al. | Foschi C et al. | Fiorini G et al.",
-        "year": "2026 | 2026 | 2026 | 2020 | 2020",
-        "title": "Detection and genomic characterization of an extensively drug-resistant Neisseria gonorrhoeae ST16406 isolate identified in Italy, 2025 | Distribution of Tetracycline and β-Lactam Resistance Genes in the Oropharyngeal and Anorectal Mucosa of Men Who Have Sex with Men: An Exploratory Study | Rectal carriage of antimicrobial resistant Enterobacteriaceae among MSM using HIV pre-exposure prophylaxis (PrEP): A cross-sectional study in Italy | Rectal screening for carbapenemase-producing Enterobacteriaceae: a proposed workflow | Antibiotic Resistance and Therapy for H. pylori Infection in Immigrant Patients Treated in Italy",
-        "sector": "AMR clinica | AMR clinica | AMR clinica | AMR clinica | AMR clinica",
-        "organism": "Neisseria gonorrhoeae XDR ST16406 | geni tet e beta-lattamasi (mucosa orofaringea e anorettale, MSM) | Enterobacteriaceae resistenti (portaggio rettale, MSM in PrEP) | Enterobacterales produttori di carbapenemasi (screening rettale) | Helicobacter pylori",
-        "doi": "https://doi.org/10.1177/09564624261435841 | https://doi.org/10.1177/10766294261457995 | https://doi.org/10.1177/09564624261434784 | https://doi.org/10.1016/j.jgar.2019.10.012 | https://doi.org/10.3390/jcm9051299",
-        "geography_note": "Il segnaposto indica dove è stato condotto lo studio, non una prevalenza."
+        "geography_basis": "Struttura nominata nel full text o nell'abstract: IRCCS Azienda Ospedaliero-Universitaria di Bologna / Policlinico Sant'Orsola-Malpighi (Via Massarenti 9). Fiorini 2020, il cui abstract diceva solo «single center (Bologna)», è stato confermato nel full text come S. Orsola Hospital. Toschi 2026: Istituto di Ematologia Seràgnoli presso IRCCS AOU di Bologna; focolaio ospedaliero di Escherichia coli OXA-48-like, non un dato di sorveglianza né un tasso regionale. OpenStreetMap Nominatim: Policlinico Sant'Orsola-Malpighi, Bologna.",
+        "study_count": 6,
+        "study_ids": "pubmed_41837856; pubmed_42257329; pubmed_41805090; pubmed_31639545; pubmed_32370005; pubmed_43195226",
+        "authors": "Cetatean R et al. | Djusse ME et al. | Calza L et al. | Foschi C et al. | Fiorini G et al. | Toschi A et al.",
+        "year": "2026 | 2026 | 2026 | 2020 | 2020 | 2026",
+        "title": "Detection and genomic characterization of an extensively drug-resistant Neisseria gonorrhoeae ST16406 isolate identified in Italy, 2025 | Distribution of Tetracycline and β-Lactam Resistance Genes in the Oropharyngeal and Anorectal Mucosa of Men Who Have Sex with Men: An Exploratory Study | Rectal carriage of antimicrobial resistant Enterobacteriaceae among MSM using HIV pre-exposure prophylaxis (PrEP): A cross-sectional study in Italy | Rectal screening for carbapenemase-producing Enterobacteriaceae: a proposed workflow | Antibiotic Resistance and Therapy for H. pylori Infection in Immigrant Patients Treated in Italy | Management and containment of an OXA-48 like-producing Escherichia coli outbreak in a hematology unit through implementation of microbiological surveillance and reinforced infection control measures",
+        "sector": "AMR clinica | AMR clinica | AMR clinica | AMR clinica | AMR clinica | AMR clinica",
+        "organism": "Neisseria gonorrhoeae XDR ST16406 | geni tet e beta-lattamasi (mucosa orofaringea e anorettale, MSM) | Enterobacteriaceae resistenti (portaggio rettale, MSM in PrEP) | Enterobacterales produttori di carbapenemasi (screening rettale) | Helicobacter pylori | Escherichia coli OXA-48-like (focolaio ospedaliero in ematologia)",
+        "doi": "https://doi.org/10.1177/09564624261435841 | https://doi.org/10.1177/10766294261457995 | https://doi.org/10.1177/09564624261434784 | https://doi.org/10.1016/j.jgar.2019.10.012 | https://doi.org/10.3390/jcm9051299 | https://doi.org/10.1017/ash.2026.10806",
+        "geography_note": "Il segnaposto indica dove è stato condotto lo studio, non una prevalenza. Per Toschi 2026: si tratta di un focolaio ospedaliero in un reparto di ematologia, non di un dato di sorveglianza né di un tasso regionale."
       }
     },
     {
